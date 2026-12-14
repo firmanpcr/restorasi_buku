@@ -1,0 +1,18 @@
+# Tema "perpustakaan arsip" + pengaturan supaya aplikasi benar-benar offline.
+[theme]
+base = "light"
+primaryColor = "#7C2D12"            # merah marun (sampul buku kulit)
+backgroundColor = "#F7F1E3"         # kertas perkamen
+secondaryBackgroundColor = "#EFE4CC"
+textColor = "#2B1B12"               # tinta cokelat tua
+font = "serif"
+
+[browser]
+gatherUsageStats = false            # tidak mengirim statistik pemakaian ke internet
+
+[server]
+headless = true
+maxUploadSize = 500                 # MB, untuk PDF buku yang besar
+
+[client]
+toolbarMode = "minimal"

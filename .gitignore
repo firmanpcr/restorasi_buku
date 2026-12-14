@@ -1,0 +1,12 @@
+# data & hasil training (besar, bisa dibuat ulang)
+data/
+**/samples/
+**/last.pth
+app_gan/buku/
+app_gan/checkpoints_backup/
+app_gan/checkpoints_foto/
+# cache & file lokal
+**/__pycache__/
+*.pyc
+app_gan/deqa_config.json
+*.zip
